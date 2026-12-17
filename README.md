@@ -1,7 +1,7 @@
 # Automotive Auction Risk & Opportunity Engine — Used-Car Lemon Detection + Opportunity Mining
 
 [![CI](https://github.com/murat-suer/automotive-auction-risk-engine/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4+-f7931e.svg)](https://scikit-learn.org/)
 
@@ -164,4 +164,4 @@ leakage-safe ML pipeline comes from the new one.
 
 [muratsuer.eu](https://muratsuer.eu) · murat@muratsuer.eu
 
-Licensed under [AGPL-3.0](LICENSE).
+Licensed under [Apache-2.0](LICENSE).
